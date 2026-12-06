@@ -1,137 +1,48 @@
+{% extends "base.html" %}
 {% load static %}
-{% load compress %}
-<!DOCTYPE html>
-<html lang="{{ current_lang }}">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta property="og:title" content="maumakanapa.art // your place to read labirhin's comics!">
-    <meta property="og:description"
-        content="here, you can read labirhin's Mau Makan Apa comic in nine languages! and check out more of his work!! (all for free!!)">
-        <meta name="description" content="here, you can read labirhin's Mau Makan Apa comic in nine languages! and check out more of his work!! (all for free!!)">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta property="og:image" content="https://maumakanapa.art/static/imgs/maumakanapathumbnail.webp">
-    <meta name="theme-color" content="#FFFFFF">
-    <title>Mau Makan Apa¿</title>
-    <link rel="icon" type="image/x-icon" href="/static/imgs/3dsadExo.ico">
-    {% compress css %}
-    <link rel="stylesheet" href="{% static 'css/about.css' %}">
-    {% endcompress %}
-</head>
-
-<body>
-    <header>
-        <div class="icons">
-            <div class="logo-icon">
-                <a href="{{ t.index }}"><img src="{% static 'imgs/logolabirhin.webp' %}" alt=""></a>
-            </div>
-            <div class="dropdown">
-                <img src="{% static 'svg/dropdown.svg' %}">
-                <div class="dropdown-content">
-                    <a href="{{ t.selector }}">webcomics</a>
-                    <a href="https://shop.labirhin.com">merch</a>
-                    <a href="https://maumakanapa.wiki.gg">wiki</a>
-                    <a href="{{ t.about }}">about</a>
-                    <li></li>
-                    <a href="/english/about">english</a>
-                    <a href="/indonesian/about">indonesian</a>
-                    <a href="/spanish/about">spanish</a>
-                    <a href="/portuguese/about">portuguese</a>
-                    <a href="/russian/about">russian</a>
-                    <a href="/italiano/about">italian</a>
-                    <a href="/filipino/about">filipino</a>
-                    <a href="/chinese/about">chinese</a>
-                    <a href="/ukrainian/about">ukrainian</a>
-                </div>
-            </div>
+{% block content %}
+<link rel="stylesheet" href="/static/css/about.css">
+<div id="donation">
+    <h2>
+        <strong>As you probably already know: </strong> <br> I'm the only one who works on this website, the one who
+        maintains it, and hosts it.
+        But unfortunately, I need a new SSD, and they are really expensive, more than what I can even have for next
+        few months. <br> I'm still 16 years old, meaning that I can't just set up some sort of gofundme, or kofi,
+        without being 18. <br>
+        so if you guys could, please donate to me via Amazon Gift Cards (yes, i know, it's stupid) and send them to
+        my email: <br> <strong>laurah@maumakanapa.art</strong> <br>
+        I hate asking for donations, it makes me feel extremely guilty, but I'm at the risk of not being able to
+        work on the website, meaning the website could rot or die, and I really don't want either of those to happen
+        :( <br>
+        I'm forever thankful for all the support you guys have given me, and I really hope that maumakanapa.art can
+        go on and live a long life! <br> -laurah
+    </h2>
+    <button class="meow" onclick="sAlert()">Okay, I'll think about it..</button>
+</div>
+<section id="aboutsec">
+    <h1>{{ t.abouth1 }}</h1>
+    <div class="main1 main">
+        <div class="sectext">
+            <h2>{{ t.about1|safe }}</h2>
+            <h2>{{ t.about2|safe }}</h2>
+            <h2>{{ t.about3|safe }}</h2>
+            <h2>{{ t.about4|safe }}</h2>
+            <h2>-laurah</h2>
         </div>
-        </div>
-        <div class="logos">
-            <a href="{{ t.index }}">
-                <img src="{% static 'imgs/logolabirhin.webp' %}" alt="">
-            </a>
-            <a href="{{ t.index }}">
-                <img src="{% static 'imgs/markiplier.webp' %}" alt="">
-            </a>
-        </div>
-        <nav>
-            <a href="{{ t.selector }}">webcomics</a>
-            <a href="https://shop.labirhin.com">merch</a>
-            <a href="https://maumakanapa.wiki.gg">wiki</a>
-            <a href="{{ t.about }}">about</a>
-            <div class="dropdown">
-                <img src="{% static 'svg/dropdown.svg' %}" onclick="showList(this)" alt="">
-                <div class="dropdown-content">
-                    <a href="/english/about">english</a>
-                    <a href="/indonesian/about">indonesian</a>
-                    <a href="/spanish/about">spanish</a>
-                    <a href="/portuguese/about">portuguese</a>
-                    <a href="/russian/about">russian</a>
-                    <a href="/italiano/about">italian</a>
-                    <a href="/filipino/about">filipino</a>
-                    <a href="/chinese/about">chinese</a>
-                    <a href="/ukrainian/about">ukrainian</a>
-                </div>
-            </div>
-        </nav>
-    </header>
-    <div id="donation">
-        <h2>
-            <strong>As you probably already know: </strong> <br> I'm the only one who works on this website, the one who
-            maintains it, and hosts it.
-            But unfortunately, I need a new SSD, and they are really expensive, more than what I can even have for next
-            few months. <br> I'm still 16 years old, meaning that I can't just set up some sort of gofundme, or kofi,
-            without being 18. <br>
-            so if you guys could, please donate to me via Amazon Gift Cards (yes, i know, it's stupid) and send them to
-            my email: <br> <strong>laurah@maumakanapa.art</strong> <br>
-            I hate asking for donations, it makes me feel extremely guilty, but I'm at the risk of not being able to
-            work on the website, meaning the website could rot or die, and I really don't want either of those to happen
-            :( <br>
-            I'm forever thankful for all the support you guys have given me, and I really hope that maumakanapa.art can
-            go on and live a long life! <br> -laurah
-        </h2>
-        <button class="meow" onclick="sAlert()">Okay, I'll think about it..</button>
     </div>
-    <section id="aboutsec">
-        <h1>{{ t.abouth1 }}</h1>
-        <div class="main1 main">
-            <div class="sectext">
-                <h2>{{ t.about1|safe }}</h2>
-                <h2>{{ t.about2|safe }}</h2>
-                <h2>{{ t.about3|safe }}</h2>
-                <h2>{{ t.about4|safe }}</h2>
-                <h2>-laurah</h2>
-            </div>
+</section>
+<section id="aboutme">
+    <h1>{{ t.aboutme }}</h1>
+    <div class="main2 main">
+        <div class="textme">
+            <h2>{{ t.aboutme1|safe }}</h2>
+            <h2>{{ t.aboutme2|safe }} <a href="https://youtube.com/@midnightmarissa">channel</a></h2>
+            <h2>{{ t.aboutme3|safe }} <a href="https://github.com/orangecatindustries/maumakanapa">github</a></h2>
+            <h2>{{ t.aboutme4 }}</h2>
         </div>
-    </section>
-    <section id="aboutme">
-        <h1>{{ t.aboutme }}</h1>
-        <div class="main2 main">
-            <div class="textme">
-                <h2>{{ t.aboutme1|safe }}</h2>
-                <h2>{{ t.aboutme2|safe }} <a href="https://youtube.com/@midnightmarissa">channel</a></h2>
-                <h2>{{ t.aboutme3|safe }} <a href="https://github.com/orangecatindustries/maumakanapa">github</a></h2>
-                <h2>{{ t.aboutme4 }}</h2>
-            </div>
-        </div>
-        <button onclick="sAlert()">What is this button?</button>
-    </section>
-    <footer>
-        <div class="jaya">
-            <img src="{% static 'imgs/footerjaya.webp' %}" alt="">
-        </div>
-        <div class="footerstuff">
-            <h1>{{ t.owned_by }}</h1>
-            <img src="{% static 'imgs/markiplier.webp' %}" alt="">
-            <h2>{{ t.assets|safe }}</h2>
-            <h2>{{ t.made_with }} <a href="https://discord.com/users/1494322472646873280">laurah</a></h2>
-        </div>
-        <div class="atom">
-            <img src="{% static 'imgs/footeratom.webp' %}" alt="">
-        </div>
-    </footer>
-</body>
+    </div>
+    <button onclick="sAlert()">What is this button?</button>
+</section>
 <script>
     function showList(imgElement) {
         const content = imgElement.nextElementSibling;
@@ -162,5 +73,4 @@
         }
     }
 </script>
-
-</html>
+{% endblock %}

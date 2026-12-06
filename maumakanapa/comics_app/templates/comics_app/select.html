@@ -1,163 +1,75 @@
+{% extends "base.html" %}
 {% load static %}
-{% load compress %}
-<!DOCTYPE html>
-<html lang="{{ current_lang }}">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta property="og:title" content="maumakanapa.art // your place to read labirhin's comics!">
-    <meta property="og:description"
-        content="here, you can read labirhin's Mau Makan Apa comic in nine languages! and check out more of his work!! (all for free!!)">
-        <meta name="description" content="here, you can read labirhin's Mau Makan Apa comic in nine languages! and check out more of his work!! (all for free!!)">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta property="og:image" content="https://maumakanapa.art/static/imgs/maumakanapathumbnail.webp">
-    <meta name="theme-color" content="#FFFFFF">
-    <title>Mau Makan Apa¿</title>
-    <link rel="icon" type="image/x-icon" href="/static/imgs/3dsadExo.ico">
-    {% compress css %}
-    <link rel="stylesheet" href="{% static 'css/select.css' %}">
-    {% endcompress %}
-</head>
-
-<body>
-    <header>
-        <div class="icons">
-            <div class="logo-icon">
-                <a href="{{ t.index }}"><img src="{% static 'imgs/logolabirhin.webp' %}" alt=""></a>
+{% block content %}
+<link rel="stylesheet" href="/static/css/select.css">
+<section id="comic">
+    <div class="container">
+        <h1>{{ t.comics_title }}</h1>
+        <div class="comselect">
+            <div class="first">
+                <a href="/{{ current_lang }}/comics/1/" style="text-decoration: none">
+                    <div class="p1 conp">
+                        <h2>{{ t.episode }} 1</h2>
+                        <h3>{{ t.ep_1 }}</h3>
+                    </div>
+                </a>
+                <a href="/{{ current_lang }}/comics/2/" style="text-decoration: none">
+                    <div class="p2 conp">
+                        <h2>{{ t.episode }} 2</h2>
+                        <h3>{{ t.ep_2 }}</h3>
+                    </div>
+                </a>
+                <a href="/{{ current_lang }}/comics/3/" style="text-decoration: none">
+                    <div class="p3 conp">
+                        <h2>{{ t.episode }} 3</h2>
+                        <h3>{{ t.ep_3 }}</h3>
+                    </div>
+                </a>
             </div>
-            <div class="dropdown">
-                <img src="{% static 'svg/dropdown.svg' %}">
-                <div class="dropdown-content">
-                    <a href="{{ t.selector }}">webcomics</a>
-                    <a href="https://shop.labirhin.com">merch</a>
-                    <a href="https://maumakanapa.wiki.gg">wiki</a>
-                    <a href="{{ t.about }}">about</a>
-                    <li></li>
-                    <a href="/english/comics">english</a>
-                    <a href="/indonesian/comics">indonesian</a>
-                    <a href="/spanish/comics">spanish</a>
-                    <a href="/portuguese/comics">portuguese</a>
-                    <a href="/russian/comics">russian</a>
-                    <a href="/italiano/comics">italian</a>
-                    <a href="/filipino/comics">filipino</a>
-                    <a href="/chinese/comics">chinese</a>
-                    <a href="/ukrainian/comics">ukrainian</a>
-                </div>
+            <div class="second">
+                <a href="/{{ current_lang }}/comics/4/" style="text-decoration: none">
+                    <div class="p4 conp">
+                        <h2>{{ t.episode }} 4</h2>
+                        <h3>{{ t.ep_4 }}</h3>
+                    </div>
+                </a>
+                <a href="/{{ current_lang }}/comics/5/" style="text-decoration: none">
+                    <div class="p5 conp">
+                        <h2>{{ t.episode }} 5</h2>
+                        <h3>{{ t.ep_5 }}</h3>
+                    </div>
+                </a>
+                <a href="/{{ current_lang }}/comics/6/" style="text-decoration: none">
+                    <div class="p6 conp">
+                        <h2>{{ t.episode }} 6</h2>
+                        <h3>{{ t.ep_6 }}</h3>
+                    </div>
+                </a>
             </div>
-        </div>
-        </div>
-        <div class="logos">
-            <a href="{{ t.index }}">
-                <img src="{% static 'imgs/logolabirhin.webp' %}" alt="">
-            </a>
-            <a href="{{ t.index }}">
-                <img src="{% static 'imgs/markiplier.webp' %}" alt="">
-            </a>
-        </div>
-        <nav>
-            <a href="{{ t.selector }}">webcomics</a>
-            <a href="https://shop.labirhin.com">merch</a>
-            <a href="https://maumakanapa.wiki.gg">wiki</a>
-            <a href="{{ t.about }}">about</a>
-            <div class="dropdown">
-                <img src="{% static 'svg/dropdown.svg' %}" onclick="showList(this)" alt="">
-                <div class="dropdown-content">
-                    <a href="/english/comics">english</a>
-                    <a href="/indonesian/comics">indonesian</a>
-                    <a href="/spanish/comics">spanish</a>
-                    <a href="/portuguese/comics">portuguese</a>
-                    <a href="/russian/comics">russian</a>
-                    <a href="/italiano/comics">italian</a>
-                    <a href="/filipino/comics">filipino</a>
-                    <a href="/chinese/comics">chinese</a>
-                    <a href="/ukrainian/comics">ukrainian</a>
-                </div>
-            </div>
-        </nav>
-    </header>
-    <section id="comic">
-        <div class="container">
-            <h1>{{ t.comics_title }}</h1>
-            <div class="comselect">
-                <div class="first">
-                    <a href="/{{ current_lang }}/comics/1/" style="text-decoration: none">
-                        <div class="p1 conp">
-                            <h2>{{ t.episode }} 1</h2>
-                            <h3>{{ t.ep_1 }}</h3>
-                        </div>
-                    </a>
-                    <a href="/{{ current_lang }}/comics/2/" style="text-decoration: none">
-                        <div class="p2 conp">
-                            <h2>{{ t.episode }} 2</h2>
-                            <h3>{{ t.ep_2 }}</h3>
-                        </div>
-                    </a>
-                    <a href="/{{ current_lang }}/comics/3/" style="text-decoration: none">
-                        <div class="p3 conp">
-                            <h2>{{ t.episode }} 3</h2>
-                            <h3>{{ t.ep_3 }}</h3>
-                        </div>
-                    </a>
-                </div>
-                <div class="second">
-                    <a href="/{{ current_lang }}/comics/4/" style="text-decoration: none">
-                        <div class="p4 conp">
-                            <h2>{{ t.episode }} 4</h2>
-                            <h3>{{ t.ep_4 }}</h3>
-                        </div>
-                    </a>
-                    <a href="/{{ current_lang }}/comics/5/" style="text-decoration: none">
-                        <div class="p5 conp">
-                            <h2>{{ t.episode }} 5</h2>
-                            <h3>{{ t.ep_5 }}</h3>
-                        </div>
-                    </a>
-                    <a href="/{{ current_lang }}/comics/6/" style="text-decoration: none">
-                        <div class="p6 conp">
-                            <h2>{{ t.episode }} 6</h2>
-                            <h3>{{ t.ep_6 }}</h3>
-                        </div>
-                    </a>
-                </div>
-                <div class="third">
-                    <a href="/{{ current_lang }}/comics/7/" style="text-decoration: none">
-                        <div class="p7 conp">
-                            <h2>{{ t.episode }} 7</h2>
-                            <h3>{{ t.ep_7 }}</h3>
-                        </div>
-                    </a>
-                    <a href="/{{ current_lang }}/comics/8/" style="text-decoration: none">
-                        <div class="p8 conp">
-                            <h2>{{ t.episode }} 8</h2>
-                            <h3>{{ t.ep_8 }}</h3>
-                        </div>
-                    </a>
-                    <a href="/{{ current_lang }}/comics/9/" style="text-decoration: none">
-                        <div class="p9 conp">
-                            <h2>{{ t.episode }} 9</h2>
-                            <h3>{{ t.ep_9 }}</h3>
-                        </div>
-                    </a>
-                </div>
+            <div class="third">
+                <a href="/{{ current_lang }}/comics/7/" style="text-decoration: none">
+                    <div class="p7 conp">
+                        <h2>{{ t.episode }} 7</h2>
+                        <h3>{{ t.ep_7 }}</h3>
+                    </div>
+                </a>
+                <a href="/{{ current_lang }}/comics/8/" style="text-decoration: none">
+                    <div class="p8 conp">
+                        <h2>{{ t.episode }} 8</h2>
+                        <h3>{{ t.ep_8 }}</h3>
+                    </div>
+                </a>
+                <a href="/{{ current_lang }}/comics/9/" style="text-decoration: none">
+                    <div class="p9 conp">
+                        <h2>{{ t.episode }} 9</h2>
+                        <h3>{{ t.ep_9 }}</h3>
+                    </div>
+                </a>
             </div>
         </div>
-    </section>
-    <footer>
-        <div class="jaya">
-            <img src="{% static 'imgs/footerjaya.webp' %}" alt="">
-        </div>
-        <div class="footerstuff">
-            <h1>{{ t.owned_by }}</h1>
-            <img src="{% static 'imgs/markiplier.webp' %}" alt="">
-            <h2>{{ t.assets|safe }}</h2>
-            <h2>{{ t.made_with }} <a href="https://discord.com/users/1494322472646873280">laurah</a></h2>
-        </div>
-        <div class="atom">
-            <img src="{% static 'imgs/footeratom.webp' %}" alt="">
-        </div>
-    </footer>
-</body>
+    </div>
+</section>
 <script>
     function showList(imgElement) {
         const content = imgElement.nextElementSibling;
@@ -165,17 +77,16 @@
     }
 
     function dropdGone(event) {
-            document.querySelectorAll('.dropdown-content.show').forEach(
-                function (dropdown) {
-                    const parentDropdown = dropdown.closest('.dropdown')
-                    if (parentDropdown && !parentDropdown.contains(event.target)) {
-                        dropdown.classList.remove('show');
-                    }
+        document.querySelectorAll('.dropdown-content.show').forEach(
+            function (dropdown) {
+                const parentDropdown = dropdown.closest('.dropdown')
+                if (parentDropdown && !parentDropdown.contains(event.target)) {
+                    dropdown.classList.remove('show');
                 }
-            )
-        }
+            }
+        )
+    }
 
     document.addEventListener('click', dropdGone);
 </script>
-
-</html>
+{% endblock %}
