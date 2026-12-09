@@ -1,0 +1,58 @@
+{% load static %}
+<header>
+    <div class="icons">
+        <div class="logo-icon">
+            <a href="{{ t.index }}"><img src="{% static 'imgs/logolabirhin.webp' %}" alt=""></a>
+        </div>
+        <div class="dropdown">
+            <img src="{% static 'svg/dropdown.svg' %}">
+            <div class="dropdown-content">
+                <a href="{{ t.selector }}">webcomics</a>
+                <a href="https://shop.labirhin.com">merch</a>
+                <a href="https://maumakanapa.wiki.gg">wiki</a>
+                <a href="{{ t.about }}">about</a>
+                <li></li>
+                <a href="/english/">english</a>
+                <a href="/indonesian/">indonesian</a>
+                <a href="/spanish/">spanish</a>
+                <a href="/portuguese/">portuguese</a>
+                <a href="/russian/">russian</a>
+                <a href="/italiano/">italian</a>
+                <a href="/filipino/">filipino</a>
+                <a href="/chinese/">chinese</a>
+                <a href="/ukrainian/">ukrainian</a>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div class="logos">
+        <a href="{{ t.index }}">
+            <img src="{% static 'imgs/logolabirhin.webp' %}" alt="">
+        </a>
+        <a href="{{ t.index }}">
+            <img src="{% static 'imgs/markiplier.webp' %}" alt="">
+        </a>
+    </div>
+    <nav>
+        <div id="pillGroup" class="pill-group" role="group" aria-label="Size">
+            <a type="button" class="pill-btn" aria-pressed="false" href="{{ t.selector }}">webcomics</a>
+            <a type="button" class="pill-btn" aria-pressed="false" href="https://shop.labirhin.com">merch</a>
+            <a type="button" class="pill-btn" aria-pressed="false" href="https://maumakanapa.wiki.gg">wiki</a>
+            <a type="button" class="pill-btn" aria-pressed="false" href="{{ t.about }}">about</a>
+        </div>
+        <div class="dropdown">
+            <img src="{% static 'svg/dropdown.svg' %}" onclick="showList(this)" alt="">
+            <div class="dropdown-content">
+                <a href="/english/">english</a>
+                <a href="/indonesian/">indonesian</a>
+                <a href="/spanish/">spanish</a>
+                <a href="/portuguese/">portuguese</a>
+                <a href="/russian/">russian</a>
+                <a href="/italiano/">italian</a>
+                <a href="/filipino/">filipino</a>
+                <a href="/chinese/">chinese</a>
+                <a href="/ukrainian/">ukrainian</a>
+            </div>
+        </div>
+    </nav>
+</header>

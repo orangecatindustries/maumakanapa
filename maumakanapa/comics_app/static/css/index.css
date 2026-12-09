@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@1..144,1..1000&display=swap');
+
 @font-face {
     font-family: "Karla";
     src: url("/static/fonts/karla.ttf") format("truetype");
@@ -30,126 +32,27 @@
 }
 
 :root {
-    --primary-font: "Karla", sans-serif;
+    --primary-font: "Google Sans Flex", sans-serif;
     --main-box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
     --main-background-color: rgba(0, 0, 0, 0.3);
 }
 
 html,
-body, button {
+body,
+button {
     max-width: 100%;
     font-family: var(--primary-font);
+    -webkit-font-smoothing: antialiased;
 }
 
 body {
-    background-image: url("/static/imgs/meow.webp");
+    background: #1e1b24;
     background-size: 2000px;
     display: flex;
     align-items: center;
     flex-direction: column;
     margin: 0;
     min-height: 100vh;
-}
-
-header {
-    position: sticky;
-    top: 20px;
-    z-index: 100;
-    width: 75%;
-    max-width: 1025px;
-    margin: 0 auto;
-    background-color: var(--main-background-color);
-    border-radius: 22px;
-    height: 60px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    box-shadow: rgba(0, 0, 0, 0.25) 0px 25px 50px -12px;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border-style: solid;
-    border-color: rgba(0, 0, 0, 0.15);
-    flex-shrink: 0;
-}
-
-header img {
-    height: 60px;
-    margin-top: -3px;
-}
-
-.logos {
-    margin-left: 15px;
-    margin-top: -5px;
-    display: flex;
-    align-items: center;
-}
-
-.logos img {
-    height: 45px;
-}
-
-header a {
-    text-decoration: none;
-    color: white;
-    font-weight: 200;
-    font-size: 22px;
-    margin-top: 15px;
-}
-
-header nav {
-    display: flex;
-    gap: 62px;
-    margin-right: 35px;
-}
-
-.icons {
-    display: none;
-}
-
-.dropdown {
-    position: relative;
-    display: inline-block;
-}
-
-.dropdown img {
-    margin-top: 10px;
-    height: 45px;
-    cursor: pointer;
-    filter: invert(1);
-}
-
-.dropdown-content {
-    position: absolute;
-    right: 0;
-    background: rgba(0, 0, 0, 0.8);
-    min-width: 180px;
-    box-shadow: var(--main-box-shadow);
-    opacity: 0;
-    transform: translateY(-10px);
-    transition: all 0.3s ease;
-    border-radius: 12px;
-    overflow: hidden;
-    pointer-events: none;
-}
-
-.dropdown-content.show {
-    opacity: 1;
-    transform: translateY(0%);
-    transition: all 0.3s ease;
-    pointer-events: all;
-}
-
-.dropdown-content a {
-    color: white;
-    padding: 12px 16px;
-    display: block;
-    font-size: 18px;
-    text-decoration: none;
-    margin-bottom: 8px;
-}
-
-.dropdown-content a:hover {
-    background: rgba(0, 0, 0, 0.8);
 }
 
 /* 1st section */
@@ -260,7 +163,8 @@ html[lang="ukrainian"] #containers h3 {
     justify-content: center;
 }
 
-.webcon, .labcon {
+.webcon,
+.labcon {
     background-color: var(--main-background-color);
     border-radius: 22px;
     height: 13em;
@@ -273,7 +177,8 @@ html[lang="ukrainian"] #containers h3 {
     position: relative;
 }
 
-.webcon h1, .labcon h1 {
+.webcon h1,
+.labcon h1 {
     color: white;
     font-weight: 200;
     position: relative;
@@ -306,7 +211,8 @@ html[lang="ukrainian"] .bigcontainer h3 {
     font-size: 35px;
 }
 
-.webcon:hover, .labcon:hover  {
+.webcon:hover,
+.labcon:hover {
     transform: scale(1.05);
     box-shadow: var(--main-box-shadow);
 }
