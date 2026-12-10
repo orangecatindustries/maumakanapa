@@ -21,6 +21,7 @@
         width: 98%;
         display: flex;
         align-items: center;
+        justify-content: space-between;
     }
 
     .nav-left {
@@ -29,21 +30,24 @@
         background-color: #3a3645;
         border: none;
         border-radius: 99px;
-        gap: 8px;
         margin: 0;
         display: flex;
         align-items: center;
         justify-content: center;
         padding: 3px;
-        border: 1px solid #49454f;
         object-fit: cover;
         clip-path: url(#wobbly-cookie);
         transition: 0.2s;
     }
 
-    .nav-left:hover {
+    .nav-left:hover,
+    .nav-right:hover {
         transition: 0.2s;
-        animation: rotation 0.5s;
+        background-color: #615c6f;
+    }
+
+    .nav-left:hover {
+        animation: rotation 0.3s;
     }
 
     @keyframes rotation {
@@ -52,13 +56,13 @@
         }
 
         33% {
-            transform: rotate(25deg);
+            transform: rotate(5deg);
         }
 
         66% {
-            transform: rotate(-25deg);
+            transform: rotate(-5deg);
         }
-        
+
         100% {
             transform: rotate(0);
         }
@@ -109,15 +113,24 @@
         border-bottom-right-radius: 999px;
     }
 
-    .pill-btn[data-selected="true"] {
-        border-radius: 999px;
-        background-color: #cfc8d8;
-        color: #27242e;
-    }
-
     .pill-btn:focus-visible {
         outline: 2px solid #ffffff;
         outline-offset: 2px;
+    }
+
+    .nav-right {
+        appearance: none;
+        cursor: pointer;
+        background-color: #3a3645;
+        border: none;
+        border-radius: 99px;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 8px 11px;
+        object-fit: cover;
+        transition: 0.2s;
     }
 </style>
 <header>
@@ -133,13 +146,16 @@
                 </defs>
             </svg>
         </div>
-        <div class="nav-right">
+        <div class="nav-middle">
             <div id="pillGroup" class="pill-group" role="group" aria-label="Size">
-                <button type="button" class="pill-btn" aria-pressed="false">Webcomic</button>
-                <button type="button" class="pill-btn" aria-pressed="false">Merch</button>
-                <button type="button" class="pill-btn" aria-pressed="false">Wiki</button>
-                <button type="button" class="pill-btn" aria-pressed="false">About</button>
+                <button type="button" class="pill-btn">Webcomic</button>
+                <button type="button" class="pill-btn">Merch</button>
+                <button type="button" class="pill-btn">Wiki</button>
+                <button type="button" class="pill-btn">About</button>
             </div>
+        </div>
+        <div class="nav-right">
+                <img src="{% static 'svg/hamburger.svg' %}" alt="Menu">
         </div>
     </div>
 </header>
