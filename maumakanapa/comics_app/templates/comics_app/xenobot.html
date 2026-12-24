@@ -105,24 +105,6 @@
     </footer>
 </body>
 <script>
-    function showList(imgElement) {
-        const content = imgElement.nextElementSibling;
-        content.classList.toggle("show")
-    }
-
-    function dropdGone(event) {
-        document.querySelectorAll('.dropdown-content.show').forEach(
-            function (dropdown) {
-                const parentDropdown = dropdown.closest('.dropdown')
-                if (parentDropdown && !parentDropdown.contains(event.target)) {
-                    dropdown.classList.remove('show');
-                }
-            }
-        )
-    }
-
-    document.addEventListener('click', dropdGone);
-
     const randolist = [
         "{% static 'sounds/xeno1.mp3' %}",
         "{% static 'sounds/xeno2.mp3' %}",

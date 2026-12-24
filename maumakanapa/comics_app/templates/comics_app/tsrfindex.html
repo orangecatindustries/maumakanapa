@@ -8,7 +8,7 @@
     <div class="maincon">
         <div class="preview">
             <div class="conprev" id="con">
-                <iframe src="https://www.youtube.com/embed/X17875y-vIQ?rel=0" style="" allowfullscreen scrolling="no"
+                <iframe src="https://www.youtube.com/embed/X17875y-vIQ?rel=0" allowfullscreen scrolling="no"
                     allow="accelerometer *; clipboard-write *; encrypted-media *; gyroscope *; picture-in-picture *; web-share *;"
                     referrerpolicy="strict-origin"></iframe>
             </div>
@@ -21,23 +21,4 @@
         </div>
     </div>
 </section>
-<script>
-    function showList(imgElement) {
-        const content = imgElement.nextElementSibling;
-        content.classList.toggle("show")
-    }
-
-    function dropdGone(event) {
-        document.querySelectorAll('.dropdown-content.show').forEach(
-            function (dropdown) {
-                const parentDropdown = dropdown.closest('.dropdown')
-                if (parentDropdown && !parentDropdown.contains(event.target)) {
-                    dropdown.classList.remove('show');
-                }
-            }
-        )
-    }
-
-    document.addEventListener('click', dropdGone);
-</script>
 {% endblock %}

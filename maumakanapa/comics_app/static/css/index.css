@@ -36,7 +36,8 @@
 }
 
 html,
-body, button {
+body,
+button {
     max-width: 100%;
     font-family: var(--primary-font);
 }
@@ -118,7 +119,8 @@ header nav {
     filter: invert(1);
 }
 
-.dropdown-content {
+.dropdown-content,
+.dropdown-content-mobile {
     position: absolute;
     right: 0;
     background: rgba(0, 0, 0, 0.8);
@@ -132,14 +134,16 @@ header nav {
     pointer-events: none;
 }
 
-.dropdown-content.show {
+.dropdown-content.show,
+.dropdown-content-mobile.show {
     opacity: 1;
     transform: translateY(0%);
     transition: all 0.3s ease;
     pointer-events: all;
 }
 
-.dropdown-content a {
+.dropdown-content a,
+.dropdown-content-mobile a {
     color: white;
     padding: 12px 16px;
     display: block;
@@ -148,7 +152,8 @@ header nav {
     margin-bottom: 8px;
 }
 
-.dropdown-content a:hover {
+.dropdown-content a:hover,
+.dropdown-content-mobile a:hover {
     background: rgba(0, 0, 0, 0.8);
 }
 
@@ -260,7 +265,8 @@ html[lang="ukrainian"] #containers h3 {
     justify-content: center;
 }
 
-.webcon, .labcon {
+.webcon,
+.labcon {
     background-color: var(--main-background-color);
     border-radius: 22px;
     height: 13em;
@@ -273,7 +279,8 @@ html[lang="ukrainian"] #containers h3 {
     position: relative;
 }
 
-.webcon h1, .labcon h1 {
+.webcon h1,
+.labcon h1 {
     color: white;
     font-weight: 200;
     position: relative;
@@ -306,7 +313,8 @@ html[lang="ukrainian"] .bigcontainer h3 {
     font-size: 35px;
 }
 
-.webcon:hover, .labcon:hover  {
+.webcon:hover,
+.labcon:hover {
     transform: scale(1.05);
     box-shadow: var(--main-box-shadow);
 }
@@ -724,20 +732,20 @@ footer img {
         display: inline-block;
     }
 
-    .dropdown-content {
+    .dropdown-content,
+    .dropdown-content-mobile {
         max-height: 520px;
     }
 
-    .dropdown:hover .dropdown-content {
+    .dropdown:hover .dropdown-content-mobile {
         opacity: 1;
         transform: translateY(0);
         pointer-events: auto;
         overflow: auto;
-        max-height: 520px;
         background: rgba(0, 0, 0, 0.8);
     }
 
-    .dropdown-content a {
+    .dropdown-content-mobile a {
         padding: 18px 20px;
         margin-top: 0;
     }

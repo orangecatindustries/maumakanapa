@@ -2,236 +2,218 @@
 {% load static %}
 
 {% block content %}
-    <section id="logo">
-        <div class="meow">
-            <div class="videostuff">
-                <video autoplay loop muted playsinline src="" alt="animated logo" id="random-media"></video>
-            </div>
+<section id="logo">
+    <div class="meow">
+        <div class="videostuff">
+            <video autoplay loop muted playsinline src="" alt="animated logo" id="random-media"></video>
         </div>
-    </section>
+    </div>
+</section>
 
-    <section id="containers">
-        <div class="bigcontainer">
-            <h3>{{ t.main_part }}</h3>
-            <div class="all">
-                <div class="first">
-                    <div class="wow-in webcon">
-                        <h1>Indonesian</h1>
-                        <h2>MMA dalam bahasa Indonesia!</h2>
-                        <a href="/indonesian/comics" class="lang-link"><button>{{ t.button }}</button></a>
-                        <img src="{% static 'imgs/indonesiapng.webp' %}" alt="">
-                        <div class="wow-gif"></div>
-                    </div>
-                    <div class="wow-en webcon">
-                        <h1>English</h1>
-                        <h2>MMA in English!</h2>
-                        <a href="/english/comics" class="lang-link"><button>{{ t.button }}</button></a>
-                        <img src="{% static 'imgs/englishpng.webp' %}" alt="">
-                        <div class="wow-gif"></div>
-                    </div>
+<section id="containers">
+    <div class="bigcontainer">
+        <h3>{{ t.main_part }}</h3>
+        <div class="all">
+            <div class="first">
+                <div class="wow-in webcon">
+                    <h1>Indonesian</h1>
+                    <h2>MMA dalam bahasa Indonesia!</h2>
+                    <a href="/indonesian/comics" class="lang-link"><button>{{ t.button }}</button></a>
+                    <img src="{% static 'imgs/indonesiapng.webp' %}" alt="">
+                    <div class="wow-gif"></div>
                 </div>
-                <div class="second">
-                    <div class="wow-sp webcon">
-                        <h1>Spanish</h1>
-                        <h2>¡MMA en español!</h2>
-                        <a href="/spanish/comics" class="lang-link"><button>{{ t.button }}</button></a>
-                        <img src="{% static 'imgs/spanishpng.webp' %}" alt="">
-                        <div class="wow-gif"></div>
-                    </div>
-                    <div class="wow-pt    webcon">
-                        <h1>Brazilian Portuguese</h1>
-                        <h2>MMA em português!</h2>
-                        <a href="/portuguese/comics" class="lang-link"><button>{{ t.button }}</button></a>
-                        <img src="{% static 'imgs/brazilgif-0.webp' %}" alt="">
-                        <div class="wow-gif"></div>
-                    </div>
-                </div>
-                <div class="third">
-                    <div class="wow-ru webcon">
-                        <h1>Russian</h1>
-                        <h2>MMA по-русски!</h2>
-                        <a href="/russian/comics" class="lang-link"><button>{{ t.button }}</button></a>
-                        <img src="{% static 'imgs/russianpng.webp' %}" alt="">
-                        <div class="wow-gif"></div>
-                    </div>
-                    <div class="wow-it webcon">
-                        <h1>Italian</h1>
-                        <h2>MMA in italiano!</h2>
-                        <a href="/italiano/comics" class="lang-link"><button>{{ t.button }}</button></a>
-                        <img src="{% static 'imgs/italianpng.webp' %}" alt="">
-                        <div class="wow-gif"></div>
-                    </div>
-                </div>
-                <div class="fourth">
-                    <div class="wow-fl webcon">
-                        <h1>Filipino</h1>
-                        <h2>MMA sa wikang Filipino!</h2>
-                        <a href="/filipino/comics" class="lang-link"><button>{{ t.button }}</button></a>
-                        <img src="{% static 'imgs/filipinopng.webp' %}" alt="">
-                        <div class="wow-gif"></div>
-                    </div>
-                    <div class="wow-ch webcon">
-                        <h1>Chinese</h1>
-                        <h2>中文版 MMA！</h2>
-                        <a href="/chinese/comics" class="lang-link"><button>{{ t.button }}</button></a>
-                        <img src="{% static 'imgs/chinapng.webp' %}" alt="">
-                        <div class="wow-gif"></div>
-                    </div>
-                </div>
-                <div class="fifth">
-                    <div class="wow-uk webcon">
-                        <h1>Ukrainian</h1>
-                        <h2>MMA українською!</h2>
-                        <a href="/ukrainian/comics" class="lang-link"><button>{{ t.button }}</button></a>
-                        <img src="{% static 'imgs/ukrainianpng.webp' %}" alt="">
-                        <div class="wow-gif"></div>
-                    </div>
+                <div class="wow-en webcon">
+                    <h1>English</h1>
+                    <h2>MMA in English!</h2>
+                    <a href="/english/comics" class="lang-link"><button>{{ t.button }}</button></a>
+                    <img src="{% static 'imgs/englishpng.webp' %}" alt="">
+                    <div class="wow-gif"></div>
                 </div>
             </div>
-            <div class="shadow">
-                <button class="expandbutton" onclick="widthChange()">{{ t.languages }}</button>
-            </div>
-        </div>
-        <div class="secbigcontainer">
-            <h3>{{ t.wantmore }}</h3>
-            <div class="all2">
-                <div class="first">
-                    <div class="rar labcon">
-                        <h1>{{ t.titlerar }}</h1>
-                        <h2>{{ t.subtitlerar }}</h2>
-                        <a href="{{ t.buttonrar }}" class="lang-link"><button>{{ t.button2 }}</button></a>
-                        <img src="{% static 'imgs/revisionafterrevision.webp' %}" alt="">
-                    </div>
-                    <div class="tsrf labcon">
-                        <h1>{{ t.titletsrf }}</h1>
-                        <h2>{{ t.subtitletsrf }}</h2>
-                        <a href="{{ t.buttontsrf }}" class="lang-link"><button>{{ t.button2 }}</button></a>
-                        <img src="{% static 'imgs/thestarsarefalling.webp' %}" alt="">
-                    </div>
+            <div class="second">
+                <div class="wow-sp webcon">
+                    <h1>Spanish</h1>
+                    <h2>¡MMA en español!</h2>
+                    <a href="/spanish/comics" class="lang-link"><button>{{ t.button }}</button></a>
+                    <img src="{% static 'imgs/spanishpng.webp' %}" alt="">
+                    <div class="wow-gif"></div>
                 </div>
-                <div class="second">
-                    <div class="mc labcon">
-                        <h1>{{ t.titlemc }}</h1>
-                        <h2>{{ t.subtitlemc }}</h2>
-                        <a href="{{ t.buttonmc }}" class="lang-link"><button>{{ t.button2 }}</button></a>
-                        <img src="{% static 'imgs/missilecity.webp' %}" alt="">
-                    </div>
-                    <div class="tbtl labcon">
-                        <h1>{{ t.titletbtl }}</h1>
-                        <h2>{{ t.subtitletbtl }}</h2>
-                        <a href="{{ t.buttontbtl }}" class="lang-link"><button>{{ t.button2 }}</button></a>
-                        <img src="{% static 'imgs/thebigtempelie.webp' %}" alt="">
-                    </div>
+                <div class="wow-pt    webcon">
+                    <h1>Brazilian Portuguese</h1>
+                    <h2>MMA em português!</h2>
+                    <a href="/portuguese/comics" class="lang-link"><button>{{ t.button }}</button></a>
+                    <img src="{% static 'imgs/brazilgif-0.webp' %}" alt="">
+                    <div class="wow-gif"></div>
+                </div>
+            </div>
+            <div class="third">
+                <div class="wow-ru webcon">
+                    <h1>Russian</h1>
+                    <h2>MMA по-русски!</h2>
+                    <a href="/russian/comics" class="lang-link"><button>{{ t.button }}</button></a>
+                    <img src="{% static 'imgs/russianpng.webp' %}" alt="">
+                    <div class="wow-gif"></div>
+                </div>
+                <div class="wow-it webcon">
+                    <h1>Italian</h1>
+                    <h2>MMA in italiano!</h2>
+                    <a href="/italiano/comics" class="lang-link"><button>{{ t.button }}</button></a>
+                    <img src="{% static 'imgs/italianpng.webp' %}" alt="">
+                    <div class="wow-gif"></div>
+                </div>
+            </div>
+            <div class="fourth">
+                <div class="wow-fl webcon">
+                    <h1>Filipino</h1>
+                    <h2>MMA sa wikang Filipino!</h2>
+                    <a href="/filipino/comics" class="lang-link"><button>{{ t.button }}</button></a>
+                    <img src="{% static 'imgs/filipinopng.webp' %}" alt="">
+                    <div class="wow-gif"></div>
+                </div>
+                <div class="wow-ch webcon">
+                    <h1>Chinese</h1>
+                    <h2>中文版 MMA！</h2>
+                    <a href="/chinese/comics" class="lang-link"><button>{{ t.button }}</button></a>
+                    <img src="{% static 'imgs/chinapng.webp' %}" alt="">
+                    <div class="wow-gif"></div>
+                </div>
+            </div>
+            <div class="fifth">
+                <div class="wow-uk webcon">
+                    <h1>Ukrainian</h1>
+                    <h2>MMA українською!</h2>
+                    <a href="/ukrainian/comics" class="lang-link"><button>{{ t.button }}</button></a>
+                    <img src="{% static 'imgs/ukrainianpng.webp' %}" alt="">
+                    <div class="wow-gif"></div>
                 </div>
             </div>
         </div>
-    </section>
-
-    <section id="about">
-        <div class="stuff">
-            <div class="title">
-                <h1>{{ t.community }}</h1>
+        <div class="shadow">
+            <button class="expandbutton" onclick="widthChange()">{{ t.languages }}</button>
+        </div>
+    </div>
+    <div class="secbigcontainer">
+        <h3>{{ t.wantmore }}</h3>
+        <div class="all2">
+            <div class="first">
+                <div class="rar labcon">
+                    <h1>{{ t.titlerar }}</h1>
+                    <h2>{{ t.subtitlerar }}</h2>
+                    <a href="{{ t.buttonrar }}" class="lang-link"><button>{{ t.button2 }}</button></a>
+                    <img src="{% static 'imgs/revisionafterrevision.webp' %}" alt="">
+                </div>
+                <div class="tsrf labcon">
+                    <h1>{{ t.titletsrf }}</h1>
+                    <h2>{{ t.subtitletsrf }}</h2>
+                    <a href="{{ t.buttontsrf }}" class="lang-link"><button>{{ t.button2 }}</button></a>
+                    <img src="{% static 'imgs/thestarsarefalling.webp' %}" alt="">
+                </div>
             </div>
-            <img class="xenobot" src="{% static 'imgs/xenobot1.webp' %}" alt="">
-            <div class="comcontainer">
-                <div class="firststuff">
-                    <a href="https://discord.gg/labirhin" style="text-decoration: none">
-                        <div class="discord socialcon">
-                            <img src="{% static 'svg/discord.svg' %}" alt="">
-                            <h2>{{ t.discord }}</h2>
-                        </div>
-                    </a>
-                    <a href="https://shop.labirhin.com" style="text-decoration: none">
-                        <div class="merch socialcon">
-                            <img src="{% static 'svg/merch.svg' %}" alt="">
-                            <h2>{{ t.merch }}</h2>
-                        </div>
-                    </a>
+            <div class="second">
+                <div class="mc labcon">
+                    <h1>{{ t.titlemc }}</h1>
+                    <h2>{{ t.subtitlemc }}</h2>
+                    <a href="{{ t.buttonmc }}" class="lang-link"><button>{{ t.button2 }}</button></a>
+                    <img src="{% static 'imgs/missilecity.webp' %}" alt="">
                 </div>
-                <div class="secondstuff">
-                    <a href="https://www.patreon.com/LABIRHIN" style="text-decoration: none">
-                        <div class="patreon socialcon">
-                            <img src="{% static 'svg/patreon.svg' %}" alt="">
-                            <h2>{{ t.patreon }}</h2>
-                        </div>
-                    </a>
-                    <a href="https://x.com/LabiLabirhin" style="text-decoration: none">
-                        <div class="twitter socialcon">
-                            <img src="{% static 'svg/twitter.svg' %}" alt="">
-                            <h2>{{ t.twitter }}</h2>
-                        </div>
-                    </a>
-                </div>
-                <div class="thirdstuff">
-                    <a href="https://www.youtube.com/@labirhin" style="text-decoration: none">
-                        <div class="youtube socialcon">
-                            <img src="{% static 'svg/youtube.svg' %}" alt="">
-                            <h2>{{ t.youtube }}</h2>
-                        </div>
-                    </a>
-                    <a href="https://maumakanapa.wiki.gg" style="text-decoration: none">
-                        <div class="wiki socialcon">
-                            <img src="{% static 'svg/book.svg' %}" alt="">
-                            <h2>{{ t.wiki }}</h2>
-                        </div>
-                    </a>
+                <div class="tbtl labcon">
+                    <h1>{{ t.titletbtl }}</h1>
+                    <h2>{{ t.subtitletbtl }}</h2>
+                    <a href="{{ t.buttontbtl }}" class="lang-link"><button>{{ t.button2 }}</button></a>
+                    <img src="{% static 'imgs/thebigtempelie.webp' %}" alt="">
                 </div>
             </div>
         </div>
-    </section>
-    <script>
-        const randolist = [
-            "{% static 'imgs/gif1.mp4' %}",
-            "{% static 'imgs/gif2.mp4' %}",
-            "{% static 'imgs/gif3.mp4' %}",
-            "{% static 'imgs/gif4.mp4' %}",
-            "{% static 'imgs/gif5.mp4' %}",
-            "{% static 'imgs/gif6.mp4' %}",
-            "{% static 'imgs/gif7.mp4' %}"
-        ]
+    </div>
+</section>
 
-        const rindex = Math.floor(Math.random() * randolist.length);
-        const selected = randolist[rindex];
-        document.getElementById("random-media").src = selected;
+<section id="about">
+    <div class="stuff">
+        <div class="title">
+            <h1>{{ t.community }}</h1>
+        </div>
+        <img class="xenobot" src="{% static 'imgs/xenobot1.webp' %}" alt="">
+        <div class="comcontainer">
+            <div class="firststuff">
+                <a href="https://discord.gg/labirhin" style="text-decoration: none">
+                    <div class="discord socialcon">
+                        <img src="{% static 'svg/discord.svg' %}" alt="">
+                        <h2>{{ t.discord }}</h2>
+                    </div>
+                </a>
+                <a href="https://shop.labirhin.com" style="text-decoration: none">
+                    <div class="merch socialcon">
+                        <img src="{% static 'svg/merch.svg' %}" alt="">
+                        <h2>{{ t.merch }}</h2>
+                    </div>
+                </a>
+            </div>
+            <div class="secondstuff">
+                <a href="https://www.patreon.com/LABIRHIN" style="text-decoration: none">
+                    <div class="patreon socialcon">
+                        <img src="{% static 'svg/patreon.svg' %}" alt="">
+                        <h2>{{ t.patreon }}</h2>
+                    </div>
+                </a>
+                <a href="https://x.com/LabiLabirhin" style="text-decoration: none">
+                    <div class="twitter socialcon">
+                        <img src="{% static 'svg/twitter.svg' %}" alt="">
+                        <h2>{{ t.twitter }}</h2>
+                    </div>
+                </a>
+            </div>
+            <div class="thirdstuff">
+                <a href="https://www.youtube.com/@labirhin" style="text-decoration: none">
+                    <div class="youtube socialcon">
+                        <img src="{% static 'svg/youtube.svg' %}" alt="">
+                        <h2>{{ t.youtube }}</h2>
+                    </div>
+                </a>
+                <a href="https://maumakanapa.wiki.gg" style="text-decoration: none">
+                    <div class="wiki socialcon">
+                        <img src="{% static 'svg/book.svg' %}" alt="">
+                        <h2>{{ t.wiki }}</h2>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+<script>
+    const randolist = [
+        "{% static 'imgs/gif1.mp4' %}",
+        "{% static 'imgs/gif2.mp4' %}",
+        "{% static 'imgs/gif3.mp4' %}",
+        "{% static 'imgs/gif4.mp4' %}",
+        "{% static 'imgs/gif5.mp4' %}",
+        "{% static 'imgs/gif6.mp4' %}",
+        "{% static 'imgs/gif7.mp4' %}"
+    ]
 
-        function showList(imgElement) {
-            const content = imgElement.nextElementSibling;
-            content.classList.toggle("show");
+    const rindex = Math.floor(Math.random() * randolist.length);
+    const selected = randolist[rindex];
+    document.getElementById("random-media").src = selected;
+
+    function widthChange() {
+        document.querySelector(".all").style.maxHeight = "2000px";
+        document.querySelector(".shadow").style.display = "none"
+    }
+
+    let countClicks = 0;
+
+    document.addEventListener('click', function (event) {
+        const xenobot = event.target.closest('.xenobot');
+        if (!xenobot) return;
+        countClicks++
+        if (countClicks >= 1) {
+            xenobot.classList.remove('show');
+            console.log('meow');
+            void xenobot.offsetWidth;
+            xenobot.classList.add("show");
+        } if (countClicks >= 10) {
+            window.location.href = "/english/xenobot";
         }
+    })
 
-        function dropdGone(event) {
-            document.querySelectorAll('.dropdown-content.show').forEach(
-                function (dropdown) {
-                    const parentDropdown = dropdown.closest('.dropdown')
-                    if (parentDropdown && !parentDropdown.contains(event.target)) {
-                        dropdown.classList.remove('show');
-                    }
-                }
-            )
-        }
-
-        document.addEventListener('click', dropdGone);
-
-        function widthChange() {
-            document.querySelector(".all").style.maxHeight = "2000px";
-            document.querySelector(".shadow").style.display = "none"
-        }
-
-        let countClicks = 0;
-
-        document.addEventListener('click', function (event) {
-            const xenobot = event.target.closest('.xenobot');
-            if (!xenobot) return;
-            countClicks++
-            if (countClicks >= 1) {
-                xenobot.classList.remove('show');
-                console.log('meow');
-                void xenobot.offsetWidth;
-                xenobot.classList.add("show");
-            } if (countClicks >= 10) {
-                window.location.href = "/english/xenobot";
-            }
-        })
-
-    </script>
+</script>
 {% endblock %}

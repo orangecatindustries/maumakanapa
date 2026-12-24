@@ -5,8 +5,8 @@
             <a href="{{ t.index }}"><img src="{% static 'imgs/logolabirhin.webp' %}" alt=""></a>
         </div>
         <div class="dropdown">
-            <img src="{% static 'svg/dropdown.svg' %}">
-            <div class="dropdown-content">
+            <img src="{% static 'svg/dropdown.svg' %}" onclick="showList(this)">
+            <div class="dropdown-content-mobile">
                 <a href="{{ t.selector }}">webcomics</a>
                 <a href="https://shop.labirhin.com">merch</a>
                 <a href="https://maumakanapa.wiki.gg">wiki</a>
@@ -21,6 +21,7 @@
                 <a href="/filipino/">filipino</a>
                 <a href="/chinese/">chinese</a>
                 <a href="/ukrainian/">ukrainian</a>
+                <a href="/thai/">thai</a>
             </div>
         </div>
     </div>
@@ -50,7 +51,27 @@
                 <a href="/filipino/">filipino</a>
                 <a href="/chinese/">chinese</a>
                 <a href="/ukrainian/">ukrainian</a>
+                <a href="/thai/">thai</a>
             </div>
         </div>
     </nav>
+    <script>
+        function showList(imgElement) {
+            const content = imgElement.nextElementSibling;
+            content.classList.toggle("show");
+        }
+
+        function dropdGone(event) {
+            document.querySelectorAll('.dropdown-content.show, .dropdown-content-mobile.show').forEach(
+                function (dropdown) {
+                    const parentDropdown = dropdown.closest('.dropdown')
+                    if (parentDropdown && !parentDropdown.contains(event.target)) {
+                        dropdown.classList.remove('show');
+                    }
+                }
+            )
+        }
+
+        document.addEventListener('click', dropdGone);
+    </script>
 </header>

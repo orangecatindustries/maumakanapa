@@ -25,5 +25,27 @@
     {% include "navbar.html" %}
     {% block content %}{% endblock %}
     {% include "footer.html" %}
+    <script>
+        const dropdownNavPc = document.querySelectorAll(".dropdown-content a");
+        const dropdownNavMobile = document.querySelectorAll(".dropdown-content-mobile a");
+        const cleanPath = window.location.pathname.replace(/^\/[^/]+/, '');
+        console.log(cleanPath);
+
+        dropdownNavPc.forEach((link) => {
+            const baseHref = link.getAttribute("href").replace(/\/$/, "");
+            link.setAttribute("href", `${baseHref}${cleanPath}`);
+        }); 
+
+        dropdownNavMobile.forEach((link, index) => {
+            const baseHref = link.getAttribute("href").replace(/\/$/, "");
+            if (index === 0) return;
+            if (index === 1) return;
+            if (index === 2) return;
+            if (index === 3) return;
+            if (index === 4) return; // i don't care about doing it this way
+            link.setAttribute("href", `${baseHref}${cleanPath}`)
+        });
+    </script>
 </body>
+
 </html>

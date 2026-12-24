@@ -11,7 +11,8 @@ class webcomic(models.Model):
         ('chinese', 'Chinese'),
         ('italiano', 'Italiano'),
         ('filipino', 'Filipino'),
-        ('ukrainian', 'Ukrainian')
+        ('ukrainian', 'Ukrainian'),
+        ('thai', 'Thai')
     ]
 
     language = models.CharField(max_length=20, choices=LANGUAGE_CHOICES)
