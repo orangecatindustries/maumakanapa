@@ -69,6 +69,11 @@ html[lang="ukrainian"] .container h1 {
     transition: 0.5s;
 }
 
+.conp:active {
+    transform: scale(0.95);
+    transition: 0.2s;
+}
+
 .p1 {
     --bg-img: url('/static/imgs/p1.webp');
     --bg-pos: 20% 90%;

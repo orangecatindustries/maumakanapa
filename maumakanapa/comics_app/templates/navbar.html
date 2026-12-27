@@ -35,43 +35,44 @@
         </a>
     </div>
     <nav>
-        <a href="{{ t.selector }}">webcomics</a>
-        <a href="https://shop.labirhin.com">merch</a>
-        <a href="https://maumakanapa.wiki.gg">wiki</a>
-        <a href="{{ t.about }}">about</a>
+        <div class="nav-controls">
+            <a href="{{ t.selector }}">webcomics</a>
+            <a href="https://shop.labirhin.com">merch</a>
+            <a href="https://maumakanapa.wiki.gg">wiki</a>
+            <a href="{{ t.about }}">about</a>
+        </div>
         <div class="dropdown">
-            <img src="{% static 'svg/dropdown.svg' %}" onclick="showList(this)" alt="">
-            <div class="dropdown-content">
-                <a href="/english/">english</a>
-                <a href="/indonesian/">indonesian</a>
-                <a href="/spanish/">spanish</a>
-                <a href="/portuguese/">portuguese</a>
-                <a href="/russian/">russian</a>
-                <a href="/italiano/">italian</a>
-                <a href="/filipino/">filipino</a>
-                <a href="/chinese/">chinese</a>
-                <a href="/ukrainian/">ukrainian</a>
-                <!-- <a href="/thai/">thai</a> -->
-            </div>
+            <img src="{% static 'svg/dropdown.svg' %}" alt="">
         </div>
     </nav>
+    <div class="dropdown-content">
+        <a href="/english/">English</a>
+        <a href="/indonesian/">Indonesian</a>
+        <a href="/spanish/">Spanish</a>
+        <a href="/portuguese/">Portuguese</a>
+        <a href="/russian/">Russian</a>
+        <a href="/italiano/">Italian</a>
+        <a href="/filipino/">Filipino</a>
+        <a href="/chinese/">Chinese</a>
+        <a href="/ukrainian/">Ukrainian</a>
+        <!-- <a href="/thai/">thai</a> -->
+    </div>
     <script>
-        function showList(imgElement) {
-            const content = imgElement.nextElementSibling;
-            content.classList.toggle("show");
-        }
+        const dropdownContent = document.querySelector(".dropdown-content");
 
-        function dropdGone(event) {
-            document.querySelectorAll('.dropdown-content.show, .dropdown-content-mobile.show').forEach(
-                function (dropdown) {
-                    const parentDropdown = dropdown.closest('.dropdown')
-                    if (parentDropdown && !parentDropdown.contains(event.target)) {
-                        dropdown.classList.remove('show');
-                    }
-                }
-            )
-        }
+        document.querySelectorAll(".dropdown img").forEach((img) => {
+            img.addEventListener("click", (event) => {
+                event.stopPropagation();
+                dropdownContent.classList.toggle("show");
+            });
+        });
 
-        document.addEventListener('click', dropdGone);
+        document.addEventListener("click", (event) => {
+            if (!dropdownContent.contains(event.target)) {
+                dropdownContent.classList.remove("show");
+            }
+        });
+
+
     </script>
 </header>

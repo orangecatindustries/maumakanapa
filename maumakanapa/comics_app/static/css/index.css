@@ -59,18 +59,25 @@ header {
     width: 75%;
     max-width: 1025px;
     margin: 0 auto;
-    background-color: var(--main-background-color);
     border-radius: 22px;
     height: 60px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     box-shadow: rgba(0, 0, 0, 0.25) 0px 25px 50px -12px;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border-style: solid;
-    border-color: rgba(0, 0, 0, 0.15);
     flex-shrink: 0;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background-color: var(--main-background-color);
+    border: solid rgba(0, 0, 0, 0.15);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
 }
 
 header img {
@@ -93,14 +100,28 @@ header a {
     text-decoration: none;
     color: white;
     font-weight: 200;
-    font-size: 22px;
+    font-size: 20px;
+}
+
+.icons a,
+.logos a {
     margin-top: 15px;
 }
 
 header nav {
     display: flex;
-    gap: 62px;
-    margin-right: 35px;
+    margin-right: 20px;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-controls {
+    display: flex;
+    gap: 30px;
+    padding: 6px 18px 6px;
+    border-radius: 14px;
+    background-color: var(--main-background-color);
+    border: solid rgba(0, 0, 0, 0.15);
 }
 
 .icons {
@@ -109,12 +130,28 @@ header nav {
 
 .dropdown {
     position: relative;
-    display: inline-block;
+    display: flex;
+    transition: all 0.2s ease;
+    padding: 0px;
+    border-radius: 14px;
+    background-color: var(--main-background-color);
+    border: solid rgba(0, 0, 0, 0.15);
+    height: 35px;
+    align-items: center;
+    transition: 0.1s all;
+}
+
+.dropdown:hover {
+    transform: scale(1.05);
+}
+
+.dropdown:active {
+    transform: scale(0.98);
 }
 
 .dropdown img {
-    margin-top: 10px;
-    height: 45px;
+    margin-top: 5px;
+    height: 100%;
     cursor: pointer;
     filter: invert(1);
 }
@@ -122,39 +159,98 @@ header nav {
 .dropdown-content,
 .dropdown-content-mobile {
     position: absolute;
-    right: 0;
-    background: rgba(0, 0, 0, 0.8);
+    right: 20px;
+    background: var(--main-background-color);
     min-width: 180px;
     box-shadow: var(--main-box-shadow);
     opacity: 0;
-    transform: translateY(-10px);
+    transform: translate(21px, -20px);
     transition: all 0.3s ease;
-    border-radius: 12px;
+    border-radius: 22px;
     overflow: hidden;
     pointer-events: none;
+    top: 68px;
+    backdrop-filter: blur(10px);
+    border: solid rgba(0, 0, 0, 0.15);
 }
 
 .dropdown-content.show,
 .dropdown-content-mobile.show {
+    display: flex;
+    flex-direction: column;
     opacity: 1;
-    transform: translateY(0%);
+    transform: translate(21px, 4px);
     transition: all 0.3s ease;
     pointer-events: all;
+}
+
+.dropdown-content.show a {
+    animation: slide-left 0.2s ease forwards;
+}
+
+.dropdown-content.show a:nth-child(2) {
+    animation-delay: 0.05s;
+}
+
+.dropdown-content.show a:nth-child(3) {
+    animation-delay: 0.1s;
+}
+
+.dropdown-content.show a:nth-child(4) {
+    animation-delay: 0.15s;
+}
+
+.dropdown-content.show a:nth-child(5) {
+    animation-delay: 0.2s;
+}
+
+.dropdown-content.show a:nth-child(6) {
+    animation-delay: 0.25s;
+}
+
+.dropdown-content.show a:nth-child(7) {
+    animation-delay: 0.3s;
+}
+
+.dropdown-content.show a:nth-child(8) {
+    animation-delay: 0.35s;
+}
+
+.dropdown-content.show a:nth-child(9) {
+    animation-delay: 0.4s;
 }
 
 .dropdown-content a,
 .dropdown-content-mobile a {
     color: white;
-    padding: 12px 16px;
+    padding: 18px 18px;
     display: block;
     font-size: 18px;
     text-decoration: none;
-    margin-bottom: 8px;
+    transition: 0.1s all;
+    opacity: 0;
+}
+
+@keyframes slide-left {
+    0% {
+        transform: translateX(10px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0px);
+        opacity: 1;
+    }
 }
 
 .dropdown-content a:hover,
 .dropdown-content-mobile a:hover {
-    background: rgba(0, 0, 0, 0.8);
+    background: rgba(0, 0, 0, 0.20);
+}
+
+.dropdown-content a:active,
+.dropdown-content-mobile a:active {
+    background: rgba(0, 0, 0, 0.35);
+    font-size: 16px;
 }
 
 /* 1st section */
@@ -275,7 +371,7 @@ html[lang="ukrainian"] #containers h3 {
     margin: 5px;
     position: relative;
     overflow: hidden;
-    transition: all 0.5s ease;
+    transition: all 0.2s ease;
     position: relative;
 }
 
@@ -292,7 +388,6 @@ html[lang="ukrainian"] #containers h3 {
 .labcon h2,
 .webcon h2 {
     position: relative;
-
     font-weight: 200;
     z-index: 3;
     color: white;
@@ -315,8 +410,14 @@ html[lang="ukrainian"] .bigcontainer h3 {
 
 .webcon:hover,
 .labcon:hover {
-    transform: scale(1.05);
+    transform: scale(1.02);
     box-shadow: var(--main-box-shadow);
+}
+
+.webcon:active,
+.labcon:active {
+    transform: scale(0.95);
+    transition: 0.2s;
 }
 
 .webcon img {
@@ -343,42 +444,6 @@ html[lang="ukrainian"] .bigcontainer h3 {
     z-index: 1;
 }
 
-.wow-pt .wow-gif {
-    background-image: url("/static/imgs/0629_5.gif");
-}
-
-.wow-en .wow-gif {
-    background-image: url("/static/imgs/englishflag.gif");
-}
-
-.wow-in .wow-gif {
-    background-image: url("/static/imgs/indonesianflag.gif");
-}
-
-.wow-sp .wow-gif {
-    background-image: url("/static/imgs/spanishflag.gif");
-}
-
-.wow-ru .wow-gif {
-    background-image: url("/static/imgs/russiangif.gif");
-}
-
-.wow-it .wow-gif {
-    background-image: url("/static/imgs/italiangif.gif");
-}
-
-.wow-fl .wow-gif {
-    background-image: url("/static/imgs/filipinogif.gif");
-}
-
-.wow-ch .wow-gif {
-    background-image: url("/static/imgs/chinagif.gif");
-}
-
-.wow-uk .wow-gif {
-    background-image: url("/static/imgs/ukrainiangif.gif");
-}
-
 .wow-gif::after {
     content: '';
     position: absolute;
@@ -388,6 +453,12 @@ html[lang="ukrainian"] .bigcontainer h3 {
     height: 100%;
     background-color: rgba(0, 0, 0, 0.6);
     transform: scale(1.05);
+}
+
+.wow-gif video {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
 }
 
 .webcon:hover .wow-gif {
@@ -436,6 +507,15 @@ html[lang="ukrainian"] .bigcontainer h3 {
     border-radius: 20em;
     cursor: pointer;
     margin: 15px;
+    transition: 0.1s all ease;
+}
+
+.expandbutton:hover {
+    transform: scale(1.01);
+}
+
+.expandbutton:active {
+    transform: scale(0.98);
 }
 
 .shadow {
@@ -446,6 +526,7 @@ html[lang="ukrainian"] .bigcontainer h3 {
     box-shadow: inset 0 -26px 18px -11px #000000;
     position: absolute;
     bottom: 0%;
+    transition: 0.5s;
 }
 
 .secbigcontainer {
