@@ -875,7 +875,15 @@ footer img {
         height: 12vh;
     }
 
+    .videostuff video {
+        height: 12vh;
+    }
+
     /* haha more stuff related to containers! */
+
+    #containers {
+        margin-top: -34px;
+    }
 
     .bigcontainer {
         margin-top: -6em;
