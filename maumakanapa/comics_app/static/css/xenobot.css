@@ -1,3 +1,7 @@
+body {
+    background-image: url("/static/imgs/backgroundxeno.webp");
+}
+
 .xenojump {
     position: fixed;
     z-index: 999;

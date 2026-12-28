@@ -1,4 +1,5 @@
 .main {
+    border: solid rgba(0, 0, 0, 0.15);
     background-color: var(--main-background-color);
     border-radius: 22px;
     padding: 2em;
@@ -16,18 +17,13 @@
 
 .sectext,
 .textme {
-    padding: 2em;
+    border: solid rgba(0, 0, 0, 0.15);
+    padding: 0em 1em;
     border-radius: 22px;
     transition: 0.5s;
     box-shadow: rgba(0, 0, 0, 0.4) 0px 0px 24px;
     backdrop-filter: blur(5px);
     -webkit-backdrop-filter: blur(5px);
-}
-
-.sectext:hover,
-.textme:hover {
-    transition: 0.5s;
-    transform: scale(1.05);
 }
 
 html[lang="russian"] #aboutsec h1,

@@ -9,6 +9,7 @@
 /* More container stuff! */
 
 .reader-container {
+    border: solid rgba(0, 0, 0, 0.15);
     background-color: var(--main-background-color);
     border-radius: 22px;
     padding: 2.5em;
@@ -80,13 +81,17 @@ html[lang="ukrainian"] .nav-btn {
     padding: 10px 24px;
     border-radius: 12px;
     text-decoration: none;
-    transition: 0.5s;
+    transition: 0.1s all;
     font-weight: 200;
 }
 
 .nav-btn:hover:not(.disabled) {
-    background: rgba(255, 255, 255, 0.35);
-    transform: scale(1.05);
+    background: rgba(255, 255, 255, 0.1);
+    transform: scale(1.02);
+}
+
+.nav-btn:active:not(.disabled) {
+    transform: scale(0.98);
 }
 
 .nav-btn.disabled {

@@ -24,6 +24,7 @@ html[lang="ukrainian"] .container h1 {
     box-shadow: rgba(0, 0, 0, 0.4) 0px 0px 24px;
     backdrop-filter: blur(5px);
     -webkit-backdrop-filter: blur(5px);
+    border: solid rgba(0, 0, 0, 0.15);
 }
 
 .first {
@@ -53,7 +54,7 @@ html[lang="ukrainian"] .container h1 {
     margin: 10px;
     position: relative;
     overflow: hidden;
-    transition: all 0.5s ease;
+    transition: all 0.2s ease;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -65,13 +66,11 @@ html[lang="ukrainian"] .container h1 {
 }
 
 .conp:hover {
-    transform: scale(1.05);
-    transition: 0.5s;
+    transform: scale(1.02);
 }
 
 .conp:active {
     transform: scale(0.95);
-    transition: 0.2s;
 }
 
 .p1 {

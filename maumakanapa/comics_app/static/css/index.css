@@ -82,14 +82,18 @@ header::before {
 
 header img {
     height: 60px;
-    margin-top: -3px;
+}
+
+.maumakanapa-logo {
+    margin-top: -24px;
+    filter: contrast(2.8);
 }
 
 .logos {
     margin-left: 15px;
-    margin-top: -5px;
     display: flex;
     align-items: center;
+    gap: 5px;
 }
 
 .logos img {
@@ -105,7 +109,7 @@ header a {
 
 .icons a,
 .logos a {
-    margin-top: 15px;
+    margin-top: 8px;
 }
 
 header nav {
@@ -122,6 +126,23 @@ header nav {
     border-radius: 14px;
     background-color: var(--main-background-color);
     border: solid rgba(0, 0, 0, 0.15);
+    transition: 0.1s all;
+}
+
+.nav-controls:hover {
+    transform: scale(1.01);
+}
+
+.nav-controls a {
+    transition: all 0.1s;
+}
+
+.nav-controls a:hover {
+    text-decoration: underline;
+    text-decoration-color: white;
+    text-decoration-thickness: 1px;
+    text-decoration-inset: 5px;
+    text-underline-offset: 5px;
 }
 
 .icons {
@@ -293,6 +314,7 @@ header nav {
 /* containers */
 
 .bigcontainer {
+    border: solid rgba(0, 0, 0, 0.15);
     background-color: var(--main-background-color);
     border-radius: 22px;
     padding: 2em;
@@ -530,6 +552,7 @@ html[lang="ukrainian"] .bigcontainer h3 {
 }
 
 .secbigcontainer {
+    border: solid rgba(0, 0, 0, 0.15);
     margin-top: 2em;
     background-color: var(--main-background-color);
     border-radius: 22px;
@@ -585,6 +608,7 @@ html[lang="ukrainian"] .labcon h2 {
 }
 
 .comcontainer {
+    border: solid rgba(0, 0, 0, 0.15);
     background-color: var(--main-background-color);
     border-radius: 22px;
     padding: 2em;
@@ -670,6 +694,7 @@ html[lang="ukrainian"] .stuff h1 {
 }
 
 .socialcon {
+    border: solid rgba(0, 0, 0, 0.15);
     background-color: var(--main-background-color);
     border-radius: 22px;
     padding: 2em;
@@ -677,17 +702,20 @@ html[lang="ukrainian"] .stuff h1 {
     margin: 5px;
     position: relative;
     overflow: hidden;
-    transition: all 0.5s ease;
+    transition: all 0.2s ease;
     display: flex;
     flex-direction: row;
     align-items: center;
     height: 5em;
     width: 21em;
-    transition: 0.5s;
 }
 
 .socialcon:hover {
-    transform: scale(1.05);
+    transform: scale(1.02);
+}
+
+.socialcon:active {
+    transform: scale(0.98);
 }
 
 .discord:hover {
