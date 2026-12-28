@@ -7,6 +7,7 @@
     -webkit-backdrop-filter: blur(20px);
     box-shadow: rgba(0, 0, 0, 0.4) 0px 0px 24px;
     width: 60%;
+    max-width: 1200px;
 }
 
 #aboutsec,
@@ -200,18 +201,16 @@ footer img {
         align-items: center;
     }
 
+    .main {
+        width: 80%;
+        padding: 0.8em;
+    }
+
     .sectext,
     .textme {
         background-color: var(--main-background-color);
-        padding: 1em;
         border-radius: 22px;
         transition: 0.5s;
-    }
-
-    .sectext:hover,
-    .textme:hover {
-        transition: 0.5s;
-        transform: scale(1.05);
     }
 
     #aboutsec h1,
@@ -225,7 +224,7 @@ footer img {
     #aboutsec h2,
     #aboutme h2 {
         color: white;
-        font-size: 2em;
+        font-size: 1.6rem;
         text-align: center;
         text-decoration: none;
     }

@@ -4,9 +4,10 @@
         <div class="logo-icon">
             <a href="{{ t.index }}"><img src="{% static 'imgs/logolabirhin.webp' %}" alt=""></a>
         </div>
-        <div class="dropdown">
+        <div class="dropdown-mobile">
             <img src="{% static 'svg/dropdown.svg' %}">
-            <div class="dropdown-content-mobile">
+        </div>
+        <div class="dropdown-content-mobile">
                 <a href="{{ t.selector }}">webcomics</a>
                 <a href="https://shop.labirhin.com">merch</a>
                 <a href="https://maumakanapa.wiki.gg">wiki</a>
@@ -23,7 +24,6 @@
                 <a href="/ukrainian/">ukrainian</a>
                 <!-- <a href="/thai/">thai</a> -->
             </div>
-        </div>
     </div>
     </div>
     <div class="logos">
@@ -59,6 +59,7 @@
     </div>
     <script>
         const dropdownContent = document.querySelector(".dropdown-content");
+        const dropdownContentMobile = document.querySelector(".dropdown-content-mobile");
 
         document.querySelectorAll(".dropdown img").forEach((img) => {
             img.addEventListener("click", (event) => {
@@ -70,6 +71,19 @@
         document.addEventListener("click", (event) => {
             if (!dropdownContent.contains(event.target)) {
                 dropdownContent.classList.remove("show");
+            }
+        });
+
+        document.querySelectorAll(".dropdown-mobile img").forEach((img) => {
+            img.addEventListener("click", (event) => {
+                event.stopPropagation();
+                dropdownContentMobile.classList.toggle("show");
+            });
+        });
+
+        document.addEventListener("click", (event) => {
+            if (!dropdownContent.contains(event.target)) {
+                dropdownContentMobile.classList.remove("show");
             }
         });
 

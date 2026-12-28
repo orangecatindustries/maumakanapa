@@ -1,5 +1,12 @@
 /* containers */
 
+#comic, .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
 .container h1 {
     font-family: "Jaya", sans-serif;
     font-size: 5em;
@@ -138,6 +145,7 @@ html[lang="ukrainian"] :is(.conp) :is(h2, h3) {
     font-weight: 200;
     margin: 0;
     font-size: 1.8em;
+    text-shadow: 0px 0px 5px black;
 }
 
 .conp h3 {
@@ -147,6 +155,7 @@ html[lang="ukrainian"] :is(.conp) :is(h2, h3) {
     font-size: 1.3em;
     margin-top: 10px;
     margin-bottom: 0;
+    text-shadow: 0px 0px 5px black;
 }
 
 
@@ -154,8 +163,16 @@ html[lang="ukrainian"] :is(.conp) :is(h2, h3) {
 
     /* haha more stuff related to containers! */
 
+    #comic {
+        width: 100%;
+    }
+
+    .container {
+        width: 90%;
+    }
+
     .comselect {
-        margin: 0;
+        width: 80%;
     }
 
     .first {
@@ -172,10 +189,9 @@ html[lang="ukrainian"] :is(.conp) :is(h2, h3) {
     }
 
     .conp {
-        min-height: 13em;
-        width: 75vw;
         margin: 20px auto;
         background-size: cover;
+        width: unset;
     }
 
     .conp h2 {
@@ -183,15 +199,11 @@ html[lang="ukrainian"] :is(.conp) :is(h2, h3) {
     }
 
     .conp h3 {
-        font-size: 1.5em;
+        font-size: 1.2em;
     }
 }
 
 @media screen and (min-width: 901px) and (max-width: 1100px) {
-    .comselect {
-        width: 78vw;
-    }
-
     .conp {
         width: 21vw;
     }

@@ -16,6 +16,7 @@
 }
 
 #con {
+    border: solid rgba(0, 0, 0, 0.15);
     background-color: var(--main-background-color);
     padding: 1.5em;
     border-radius: 22px;
@@ -66,76 +67,30 @@ html[lang="ukrainian"] .context h2 {
     font-family: "Labirhin", sans-serif;
     color: white;
     text-align: center;
-    font-size: 2em;
     max-width: 700px;
     margin: 0;
 }
 
 @media screen and (max-width: 900px) {
-
-    header nav,
-    .logos {
-        display: none;
-    }
-
-    .icons {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        width: 100%;
-        padding: 0 15px;
-        box-sizing: border-box;
-    }
-
-    .icons .logo-icon img {
-        margin-top: 10px;
-        height: 60px;
-    }
-
-    .dropdown {
-        position: relative;
-        display: inline-block;
-    }
-
-    .dropdown img {
-        margin-top: 10px;
-        height: 45px;
-        cursor: pointer;
-        filter: invert(1);
-    }
-
-    .dropdown-content {
-        max-height: 520px;
-    }
-
-    .dropdown:hover .dropdown-content {
-        opacity: 1;
-        transform: translateY(0);
-        pointer-events: auto;
-        overflow: auto;
-        max-height: 520px;
-        background: rgba(0, 0, 0, 0.8);
-    }
-
-    .dropdown-content a {
-        padding: 18px 20px;
-        margin-top: 0;
-    }
-
-    .dropdown li {
-        display: flex;
-        margin: 12px;
-        border-bottom: 1px solid #999999;
-    }
-
     #maininfo {
         margin-top: 0;
         margin-bottom: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
     }
 
     .maincon {
-        margin-top: 4em;
+        margin-top: 2em;
         flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1em;
+    }
+
+    .preview, .text {
+        width: 100%;
     }
 
     #con {
@@ -144,6 +99,11 @@ html[lang="ukrainian"] .context h2 {
 
     .context h1 {
         text-align: center;
+        font-size: 2rem;
+    }
+
+    .context h2 {
+        font-size: 1.6rem;
     }
 }
 
