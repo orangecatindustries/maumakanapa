@@ -241,7 +241,7 @@ header nav {
     animation-delay: 0.4s;
 }
 
-.dropdown-content-mobile.show a:nth-child(10) {
+.dropdown-content-mobile.show a:nth-child(10), .dropdown-content.show a:nth-child(10) {
     animation-delay: 0.45s;
 }
 

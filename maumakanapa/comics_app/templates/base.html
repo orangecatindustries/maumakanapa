@@ -28,7 +28,7 @@
     <script>
         const dropdownNavPc = document.querySelectorAll(".dropdown-content a");
         const dropdownNavMobile = document.querySelectorAll(".dropdown-content-mobile a");
-        const cleanPath = window.location.pathname.replace(/^\/[^/]+/, '');
+        const cleanPath = window.location.pathname.replace(/^\/[^/]+/, ''); // this is complicated shit
         console.log(cleanPath);
 
         dropdownNavPc.forEach((link) => {
